@@ -7,21 +7,24 @@ import Login from './Login'
 
 const Layout = () => {
 
-  const{user,loading}=useSelector(state=>state.auth)
-  if(loading)
+  const {user, loading} = useSelector(state => state.auth)
+
+  if(loading){
     return <Loader />
+  }
 
   return (
     <div>
       {
-        user?(<div className='min-h-screen bg-gray-50'>
-      <Navbar/>
-      <Outlet/>
-    </div>)
-    :
-    (<Login/>)
+        user ? (
+        <div className='min-h-screen bg-gray-50'>
+          <Navbar />
+          <Outlet />
+        </div>
+      ) 
+      : <Login />
       }
-    
+      
     </div>
   )
 }

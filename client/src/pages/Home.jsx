@@ -1,21 +1,22 @@
-import React from 'react'
-import Hero from '../components/home/Hero';
-import Features from '../components/home/Features';
-import Testimonials from '../components/home/Testimonials';
-import Cta from '../components/home/Cta';
-import Footer from '../components/home/Footer';
+import React from "react";
+import Banner from "../components/home/Banner";
+import Hero from "../components/home/Hero";
+import Features from "../components/home/Features";
+import Testimonial from "../components/home/Testimonial";
+import CallToAction from "../components/home/CallToAction";
+import Footer from "../components/home/Footer";
 
 const Home = () => {
-  const [menuOpen, setMenuOpen] = React.useState(false);
   return (
-   <div>
-    <Hero/>
-    <Features/>
-    <Testimonials/>
-    <Cta/>
-    <Footer/>
-   </div>
-  )
-}
+    <div>
+      {/* <Banner /> */}
+      <Hero />
+      <Features />
+      <Testimonial />
+      <CallToAction />
+      <Footer />
+    </div>
+  );
+};
 
 export default Home;
